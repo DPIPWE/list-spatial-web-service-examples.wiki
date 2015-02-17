@@ -1,2 +1,2 @@
-## LIST Spatial Web Service Documentation and Usage
+### LIST Spatial Web Service Documentation and Usage
 * [[Basic Usage]]
